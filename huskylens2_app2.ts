@@ -597,7 +597,6 @@ namespace huskylens2 {
     //% block="get QR code recognition result"
     //% weight=84
     //% subcategory="QR code recognition"
-    //% blockHidden=true
     export function getResultQRCodeRecognition(): void {
         getResultInternal(Algorithm.AlgorithmQrCodeRecognition);
     }
@@ -606,7 +605,6 @@ namespace huskylens2 {
     //% block="whether QR code detected"
     //% weight=83
     //% subcategory="QR code recognition"
-    //% blockHidden=true
     export function availableQRCodeRecognition(): boolean {
         return availableInternal(Algorithm.AlgorithmQrCodeRecognition);
     }
@@ -618,7 +616,6 @@ namespace huskylens2 {
     //% block="QR code near center %property"
     //% weight=82
     //% subcategory="QR code recognition"
-    //% blockHidden=true
     export function cachedCenterQRCodeResult(property: BasePropertyContentId): any {
         const r = cachedCenterResultInternal(Algorithm.AlgorithmQrCodeRecognition);
         return getQRCodePropertyValue(r, property);
@@ -628,7 +625,6 @@ namespace huskylens2 {
     //% block="number of detected QR codes"
     //% weight=81
     //% subcategory="QR code recognition"
-    //% blockHidden=true
     export function cachedResultNumQRCode(): number {
         return cachedResultNumInternal(Algorithm.AlgorithmQrCodeRecognition);
     }
@@ -642,7 +638,6 @@ namespace huskylens2 {
     //% weight=80
     //% index.min=1 index.defl=1
     //% subcategory="QR code recognition"
-    //% blockHidden=true
     export function cachedResultQRCodeProperty(index: number, property: BasePropertyContentId): any {
         const r = cachedResultByIndexInternal(Algorithm.AlgorithmQrCodeRecognition, index - 1);
         return getQRCodePropertyValue(r, property);
@@ -652,7 +647,6 @@ namespace huskylens2 {
     //% block="number of learned QR code Ids"
     //% weight=79
     //% subcategory="QR code recognition"
-    //% blockHidden=true
     export function totalLearnedQRCodeIds(): number {
         return cachedResultLearnedNumInternal(Algorithm.AlgorithmQrCodeRecognition);
     }
@@ -665,7 +659,6 @@ namespace huskylens2 {
     //% weight=78
     //% index.min=1 index.defl=1
     //% subcategory="QR code recognition"
-    //% blockHidden=true
     export function qrcodeIdExists(index: number): boolean {
         const r = cachedResultByIdInternal(Algorithm.AlgorithmQrCodeRecognition, index);
         return r != null;
@@ -679,7 +672,6 @@ namespace huskylens2 {
     //% weight=77
     //% index.min=1 index.defl=1
     //% subcategory="QR code recognition"
-    //% blockHidden=true
     export function totalQRCodeById(index: number): number {
         return cachedResultNumByIdInternal(Algorithm.AlgorithmQrCodeRecognition, index);
     }
@@ -693,7 +685,6 @@ namespace huskylens2 {
     //% weight=76
     //% index.min=1 index.defl=1
     //% subcategory="QR code recognition"
-    //% blockHidden=true
     export function QRCodePropertyById(index: number, property: BasePropertyContent): any {
         const r = cachedResultByIdInternal(Algorithm.AlgorithmQrCodeRecognition, index);
         return getQRCodePropertyValue(r, property);
@@ -710,7 +701,6 @@ namespace huskylens2 {
     //% Id.min=1 Id.defl=1
     //% n.min=1 n.defl=1
     //% subcategory="QR code recognition"
-    //% blockHidden=true
     export function QRCodePropertyByIdNth(Id: number, index: number, property: BasePropertyContent): any {
         const r = cachedIndexResultByIdInternal(Algorithm.AlgorithmQrCodeRecognition, Id, index - 1);
         return getQRCodePropertyValue(r, property);

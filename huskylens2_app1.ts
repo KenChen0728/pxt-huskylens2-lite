@@ -48,7 +48,6 @@ namespace huskylens2 {
         //% blockHidden=true
         //% block="barcode recognition"
         AlgorithmBarcodeRecognition = 17,        // 17
-        //% blockHidden=true
         //% block="QR code recognition"
         AlgorithmQrCodeRecognition = 18,       // 18
     }
@@ -92,7 +91,6 @@ namespace huskylens2 {
         //% blockHidden=true
         //% block="barcode recognition"
         AlgorithmBarcodeRecognition = 17,        // 17
-        //% blockHidden=true
         //% block="QR code recognition"
         AlgorithmQrCodeRecognition = 18,       // 18
     }
@@ -134,7 +132,6 @@ namespace huskylens2 {
         //% blockHidden=true
         //% block="barcode recognition"
         AlgorithmBarcodeRecognition = 17,        // 17
-        //% blockHidden=true
         //% block="QR code recognition"
         AlgorithmQrCodeRecognition = 18,       // 18
     }
@@ -184,7 +181,6 @@ namespace huskylens2 {
         //% blockHidden=true
         //% block="barcode recognition"
         AlgorithmBarcodeRecognition = 17,        // 17
-        //% blockHidden=true
         //% block="QR code recognition"
         AlgorithmQrCodeRecognition = 18,       // 18
         //% blockHidden=true
